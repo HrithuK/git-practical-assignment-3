@@ -1,4 +1,8 @@
 def greet(name):
-    print("Hello, " + name + "!")
+    if not name.strip():
+        print("Hello, stranger!")
+    else:
+        print("Hello, " + name + "!")
 
-greet("Hrithu")
+user = input("Enter your name: ")
+greet(user)
